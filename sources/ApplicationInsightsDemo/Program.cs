@@ -13,6 +13,8 @@ internal static class Program
         builder.Services.AddEndpointsApiExplorer();
         builder.Services.AddSwaggerGen();
 
+        builder.Services.AddApplicationInsightsTelemetry();
+
         WebApplication app = builder.Build();
 
         // Configure the HTTP request pipeline.
