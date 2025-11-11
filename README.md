@@ -1,6 +1,6 @@
 ﻿# Azure Application Insights with ASP.NET Core Demo
 
-A tutorial that shows how to connect and use Application Insights from an ASP.NET Core application.
+A tutorial that shows how to configure and use Azure Application Insights from an ASP.NET Core application.
 
 ## License
 
